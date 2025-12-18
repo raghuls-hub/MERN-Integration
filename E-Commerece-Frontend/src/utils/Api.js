@@ -1,1 +1,1 @@
-export const API = 'https://navi-shopping-ruav.onrender.com:5000'
+export const API = 'https://navi-shopping-ruav.onrender.com'
